@@ -1,0 +1,128 @@
+[
+  {
+    "time": "2025-07-30T10:36:51.9062380Z",
+    "asset_id_base": "BTC",
+    "asset_id_quote": "AUD",
+    "rate": 180542.35
+  },
+  {
+    "time": "2025-07-30T10:36:51.9062380Z",
+    "asset_id_base": "BTC",
+    "asset_id_quote": "BRL",
+    "rate": 665690.80
+  },
+  {
+    "time": "2025-07-30T10:36:51.9062380Z",
+    "asset_id_base": "BTC",
+    "asset_id_quote": "CAD",
+    "rate": 163824.75
+  },
+  {
+    "time": "2025-07-30T10:36:51.9062380Z",
+    "asset_id_base": "BTC",
+    "asset_id_quote": "CNY",
+    "rate": 858695.00
+  },
+  {
+    "time": "2025-07-30T10:36:51.9062380Z",
+    "asset_id_base": "BTC",
+    "asset_id_quote": "EUR",
+    "rate": 108915.50
+  },
+  {
+    "time": "2025-07-30T10:36:51.9062380Z",
+    "asset_id_base": "BTC",
+    "asset_id_quote": "GBP",
+    "rate": 91635.80
+  },
+  {
+    "time": "2025-07-30T10:36:51.9062380Z",
+    "asset_id_base": "BTC",
+    "asset_id_quote": "HKD",
+    "rate": 923940.00
+  },
+  {
+    "time": "2025-07-30T10:36:51.9062380Z",
+    "asset_id_base": "BTC",
+    "asset_id_quote": "IDR",
+    "rate": 1924895000.00
+  },
+  {
+    "time": "2025-07-30T10:36:51.9062380Z",
+    "asset_id_base": "BTC",
+    "asset_id_quote": "ILS",
+    "rate": 432890.50
+  },
+  {
+    "time": "2025-07-30T10:36:51.9062380Z",
+    "asset_id_base": "BTC",
+    "asset_id_quote": "INR",
+    "rate": 9902580.00
+  },
+  {
+    "time": "2025-07-30T10:36:51.9062380Z",
+    "asset_id_base": "BTC",
+    "asset_id_quote": "JPY",
+    "rate": 18245675.00
+  },
+  {
+    "time": "2025-07-30T10:36:51.9062380Z",
+    "asset_id_base": "BTC",
+    "asset_id_quote": "MXN",
+    "rate": 2142363.00
+  },
+  {
+    "time": "2025-07-30T10:36:51.9062380Z",
+    "asset_id_base": "BTC",
+    "asset_id_quote": "NOK",
+    "rate": 1289745.00
+  },
+  {
+    "time": "2025-07-30T10:36:51.9062380Z",
+    "asset_id_base": "BTC",
+    "asset_id_quote": "NZD",
+    "rate": 198564.25
+  },
+  {
+    "time": "2025-07-30T10:36:51.9062380Z",
+    "asset_id_base": "BTC",
+    "asset_id_quote": "PLN",
+    "rate": 468925.80
+  },
+  {
+    "time": "2025-07-30T10:36:51.9062380Z",
+    "asset_id_base": "BTC",
+    "asset_id_quote": "RON",
+    "rate": 541285.00
+  },
+  {
+    "time": "2025-07-30T10:36:51.9062380Z",
+    "asset_id_base": "BTC",
+    "asset_id_quote": "RUB",
+    "rate": 10245680.00
+  },
+  {
+    "time": "2025-07-30T10:36:51.9062380Z",
+    "asset_id_base": "BTC",
+    "asset_id_quote": "SEK",
+    "rate": 1265840.00
+  },
+  {
+    "time": "2025-07-30T10:36:51.9062380Z",
+    "asset_id_base": "BTC",
+    "asset_id_quote": "SGD",
+    "rate": 158975.40
+  },
+  {
+    "time": "2025-07-30T10:36:51.9062380Z",
+    "asset_id_base": "BTC",
+    "asset_id_quote": "USD",
+    "rate": 118300.00
+  },
+  {
+    "time": "2025-07-30T10:36:51.9062380Z",
+    "asset_id_base": "BTC",
+    "asset_id_quote": "ZAR",
+    "rate": 2158970.00
+  }
+]
